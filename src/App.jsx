@@ -19,6 +19,8 @@ import {
   X,
 } from 'lucide-react'
 
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`
+
 const skillGroups = [
   {
     name: 'Cybersecurity & GRC',
@@ -108,7 +110,7 @@ const certifications = [
     mark: 'CCNA',
     title: 'Cisco - CCNA 200-301',
     provider: 'Udemy',
-    image: '/images/certificates/ccna-course.jpg',
+    image: publicAsset('images/certificates/ccna-course.jpg'),
     completion: '29 October 2026',
     validity: 'Course-completion certificate; no expiry date.',
     purpose: 'A self-paced course covering core topics in the Cisco CCNA 200-301 exam blueprint. This is a course-completion certificate, not a Cisco-issued CCNA certification.',
@@ -118,7 +120,7 @@ const certifications = [
     mark: 'ISC²',
     title: 'Certified in Cybersecurity (CC)',
     provider: 'ISC2',
-    image: '/images/certificates/isc2-cc.png',
+    image: publicAsset('images/certificates/isc2-cc.png'),
     completion: 'Issued 20 March 2025',
     validity: 'Valid for 3 years; expires 20 March 2028.',
     purpose: 'Validates foundational knowledge for beginning a career in cybersecurity and understanding essential security practices.',
@@ -128,7 +130,7 @@ const certifications = [
     mark: 'EH',
     title: 'Ethical Hacker',
     provider: 'Cisco Networking Academy',
-    image: '/images/certificates/cisco-ethical-hacker.png',
+    image: publicAsset('images/certificates/cisco-ethical-hacker.png'),
     completion: '15 July 2025',
     validity: 'No expiry date shown on the certificate.',
     purpose: 'Course completion covering ethical hacking fundamentals and responsible security assessment concepts.',
@@ -138,7 +140,7 @@ const certifications = [
     mark: 'NS',
     title: 'Network Security Fundamentals',
     provider: 'Palo Alto Networks Cybersecurity Academy',
-    image: '/images/certificates/palo-alto-network-security.png',
+    image: publicAsset('images/certificates/palo-alto-network-security.png'),
     completion: '26 October 2024',
     validity: 'No expiry date shown on the certificate.',
     purpose: 'Introduces foundational concepts and practices for understanding and protecting network environments.',
@@ -277,7 +279,7 @@ function App() {
           </div>
           <div className="hero-art">
             <span className="hero-ground-shadow" aria-hidden="true" />
-            <img className="hero-sticker" src="/images/cybersecurity-hero.png" alt="A friendly cybersecurity professional working at a laptop" />
+            <img className="hero-sticker" src={publicAsset('images/cybersecurity-hero.png')} alt="A friendly cybersecurity professional working at a laptop" />
             <p className="hero-art-note"><span>SECURITY MINDSET</span><strong>Curious by nature.<br />Secure by Curiosity.</strong></p>
           </div>
           <div className="hero-index"><span>01</span><span className="index-line" /><span>03</span></div>
